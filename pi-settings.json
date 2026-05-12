@@ -1,0 +1,10 @@
+{
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-5.5",
+  "defaultThinkingLevel": "medium",
+  "theme": "light",
+  "packages": [
+    "npm:@alexanderfortin/pi-token-usage",
+    "npm:@e9n/pi-context"
+  ]
+}

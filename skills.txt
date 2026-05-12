@@ -1,0 +1,3 @@
+# One skills.sh install target per line.
+# Format: <repo-url> --skill <skill-name>
+https://github.com/mendableai/firecrawl-skills --skill firecrawl

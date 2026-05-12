@@ -1,0 +1,4 @@
+# Pi packages installed by the bootstrap scripts.
+# minimal-footer is local in ./extensions, not installed from npm.
+npm:@alexanderfortin/pi-token-usage
+npm:@e9n/pi-context

@@ -1,0 +1,14 @@
+# Secrets and machine-local state
+.env
+*.env
+
+# Pi credentials and sessions if someone copies ~/.pi here
+.pi/agent/auth.json
+.pi/agent/sessions/
+auth.json
+sessions/
+
+# Dependencies / generated files
+node_modules/
+npm-debug.log*
+.DS_Store
